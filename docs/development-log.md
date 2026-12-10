@@ -451,3 +451,8 @@ problem like when the controller is out of electricity or the batteries run out,
 ## 27 November 2026
 
 Right now I am waiting for a new accumulator, because the one that i bought was defective. I just have to test that the drone flies good, and everything else looks looks fine, idk. I hope it will fly. The approximate time is 3-4 December.
+
+
+## 10 December 2026
+
+Unfortunately, the new accumulator will arrive between 18-22 December. I don't know why it is delaying, so I can only wait. I am really sorry for doing this project so long.
